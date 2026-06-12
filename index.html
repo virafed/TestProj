@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    /* ─── RESET & BASE ─────────────────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -40,17 +39,14 @@
     textarea, input, select { font-family: inherit; }
     img { max-width: 100%; display: block; }
 
-    /* ─── LAYOUT ────────────────────────────────────────────────── */
     .app { display: grid; grid-template-columns: 260px 1fr 300px; min-height: 100vh; gap: 0; }
     .sidebar-left  { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--white); border-right: 1px solid var(--gray-30); padding: 28px 20px; }
     .main-feed     { padding: 28px 24px; max-width: 680px; }
     .sidebar-right { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--white); border-left: 1px solid var(--gray-30); padding: 28px 20px; }
 
-    /* ─── TOPBAR (mobile) ───────────────────────────────────────── */
     .topbar { display: none; background: var(--white); border-bottom: 1px solid var(--gray-30); padding: 14px 20px; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
     .topbar-logo { font-weight: 700; font-size: 18px; letter-spacing: -0.5px; }
 
-    /* ─── LOGO ──────────────────────────────────────────────────── */
     .logo {
       font-size: 22px;
       font-weight: 700;
@@ -60,7 +56,6 @@
     }
     .logo span { color: var(--accent); }
 
-    /* ─── NAV ───────────────────────────────────────────────────── */
     .nav { display: flex; flex-direction: column; gap: 4px; }
     .nav-item {
       display: flex; align-items: center; gap: 12px;
@@ -73,7 +68,6 @@
     .nav-item .icon { font-size: 18px; width: 24px; text-align: center; }
     .nav-divider { height: 1px; background: var(--gray-30); margin: 12px 0; }
 
-    /* ─── USER CARD ─────────────────────────────────────────────── */
     .user-card {
       display: flex; align-items: center; gap: 12px;
       padding: 12px 14px; border-radius: var(--r-sm);
@@ -90,19 +84,16 @@
     .user-info .name { font-weight: 600; font-size: 14px; }
     .user-info .handle { font-size: 12px; color: var(--gray-60); }
 
-    /* ─── SECTION TITLE ─────────────────────────────────────────── */
     .section-title {
       font-size: 11px; font-weight: 600; letter-spacing: 1.2px;
       text-transform: uppercase; color: var(--gray-60);
       margin-bottom: 14px; padding: 0 4px;
     }
 
-    /* ─── FEED HEADER ───────────────────────────────────────────── */
     .feed-header { margin-bottom: 24px; }
     .feed-title { font-size: 24px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 4px; }
     .feed-sub { color: var(--gray-60); font-size: 14px; }
 
-    /* ─── TABS ──────────────────────────────────────────────────── */
     .tabs {
       display: flex; gap: 0; border-bottom: 1px solid var(--gray-30);
       margin-bottom: 24px;
@@ -116,7 +107,6 @@
     .tab.active { color: var(--black); border-bottom-color: var(--black); }
     .tab:hover { color: var(--black); }
 
-    /* ─── CREATE POST ───────────────────────────────────────────── */
     .create-box {
       background: var(--white); border-radius: var(--r);
       padding: 18px; margin-bottom: 20px;
@@ -147,7 +137,6 @@
     }
     .post-btn:hover { opacity: .8; }
 
-    /* ─── CARD ──────────────────────────────────────────────────── */
     .card {
       background: var(--white); border-radius: var(--r);
       border: 1px solid var(--gray-30); margin-bottom: 16px;
@@ -156,7 +145,6 @@
     .card:hover { box-shadow: 0 4px 20px rgba(0,0,0,.07); }
     .card-body { padding: 18px; }
 
-    /* post header */
     .post-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
     .post-meta { flex: 1; }
     .post-author { font-weight: 600; font-size: 14px; }
@@ -170,18 +158,15 @@
     .badge-request { background: #f8d7da; color: #721c24; }
     .badge-done    { background: #d4edda; color: #155724; }
 
-    /* post content */
     .post-text { font-size: 15px; line-height: 1.65; margin-bottom: 14px; }
     .post-text .highlight { color: var(--accent); font-weight: 500; }
 
-    /* goal progress */
     .goal-block { margin-bottom: 14px; }
     .goal-label { display: flex; justify-content: space-between; font-size: 13px; color: var(--gray-60); margin-bottom: 6px; }
     .progress-bar { height: 6px; background: var(--gray-10); border-radius: 3px; overflow: hidden; }
     .progress-fill { height: 100%; background: var(--black); border-radius: 3px; transition: width .4s; }
     .progress-fill.done { background: var(--green); }
 
-    /* item grid (declutter / giveaway) */
     .item-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
     .item-thumb {
       aspect-ratio: 1; border-radius: 8px; overflow: hidden;
@@ -198,7 +183,6 @@
       padding: 2px 7px; border-radius: 10px; font-weight: 500;
     }
 
-    /* request card */
     .request-block {
       background: var(--gray-10); border-radius: 8px;
       padding: 14px; margin-bottom: 14px; display: flex; gap: 14px; align-items: center;
@@ -207,7 +191,6 @@
     .request-info .req-title { font-weight: 600; font-size: 14px; margin-bottom: 2px; }
     .request-info .req-sub   { font-size: 13px; color: var(--gray-60); }
 
-    /* post actions */
     .post-actions { display: flex; gap: 0; border-top: 1px solid var(--gray-10); margin-top: 4px; }
     .action-btn {
       flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
@@ -220,7 +203,6 @@
     @keyframes pop { 0%,100% { transform: scale(1); } 50% { transform: scale(1.4); } }
     .action-icon { font-size: 16px; }
 
-    /* ─── COMMENTS ──────────────────────────────────────────────── */
     .comments-section { padding: 0 18px 16px; display: none; }
     .comments-section.open { display: block; }
     .comment-input-row { display: flex; gap: 10px; margin-bottom: 14px; }
@@ -241,11 +223,9 @@
     .comment-text   { font-size: 13px; color: var(--gray-90); margin-top: 1px; }
     .comment-time   { font-size: 11px; color: var(--gray-60); margin-top: 3px; }
 
-    /* ─── RIGHT SIDEBAR ─────────────────────────────────────────── */
     .widget { margin-bottom: 28px; }
     .widget-title { font-size: 13px; font-weight: 700; margin-bottom: 14px; letter-spacing: -.2px; }
 
-    /* leaderboard */
     .leader-item {
       display: flex; align-items: center; gap: 10px;
       padding: 8px 0; border-bottom: 1px solid var(--gray-10);
@@ -256,7 +236,6 @@
     .leader-score { font-size: 12px; color: var(--gray-60); }
     .leader-crown { font-size: 14px; }
 
-    /* trending tags */
     .tags-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
     .tag-chip {
       padding: 5px 12px; border-radius: 20px; border: 1px solid var(--gray-30);
@@ -265,7 +244,6 @@
     }
     .tag-chip:hover { background: var(--black); color: var(--white); border-color: var(--black); }
 
-    /* giveaway widget */
     .giveaway-list { display: flex; flex-direction: column; gap: 10px; }
     .giveaway-item {
       display: flex; gap: 12px; align-items: center;
@@ -282,7 +260,6 @@
     .giveaway-info .g-from { font-size: 12px; color: var(--gray-60); }
     .giveaway-info .g-requests { font-size: 11px; color: var(--accent); font-weight: 500; }
 
-    /* ─── MODAL ─────────────────────────────────────────────────── */
     .modal-overlay {
       display: none; position: fixed; inset: 0; background: rgba(0,0,0,.4);
       z-index: 200; align-items: center; justify-content: center;
@@ -310,7 +287,6 @@
     }
     .form-submit:hover { opacity: .8; }
 
-    /* ─── TOAST ─────────────────────────────────────────────────── */
     .toast {
       position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px);
       background: var(--black); color: var(--white); padding: 12px 24px;
@@ -319,12 +295,10 @@
     }
     .toast.show { transform: translateX(-50%) translateY(0); }
 
-    /* ─── EMPTY STATE ────────────────────────────────────────────── */
     .empty-state { text-align: center; padding: 48px 0; color: var(--gray-60); }
     .empty-icon  { font-size: 48px; margin-bottom: 12px; }
     .empty-text  { font-size: 15px; }
 
-    /* ─── RESPONSIVE ─────────────────────────────────────────────── */
     @media (max-width: 1100px) {
       .app { grid-template-columns: 240px 1fr; }
       .sidebar-right { display: none; }
@@ -339,7 +313,6 @@
 </head>
 <body>
 
-<!-- MOBILE TOPBAR -->
 <div class="topbar">
   <div class="topbar-logo">Розхламись<span style="color:var(--accent)">.</span></div>
   <button class="post-btn" onclick="openModal('createModal')">+ Пост</button>
@@ -347,10 +320,8 @@
 
 <div class="app">
 
-  <!-- ═══════════════════════════════ LEFT SIDEBAR ══════ -->
   <aside class="sidebar-left">
     <div class="logo">Розхламись<span>.</span></div>
-
     <nav class="nav">
       <div class="section-title">Меню</div>
       <div class="nav-item active" onclick="switchTab('all')">
@@ -368,20 +339,15 @@
       <div class="nav-item" onclick="openModal('createModal')">
         <span class="icon">✏️</span> Новий пост
       </div>
-
       <div class="nav-divider"></div>
       <div class="section-title">Спільнота</div>
+      <div class="nav-item"><span class="icon">👥</span> Люди</div>
+      <div class="nav-item"><span class="icon">🏆</span> Рейтинг</div>
       <div class="nav-item">
-        <span class="icon">👥</span> Люди
-      </div>
-      <div class="nav-item">
-        <span class="icon">🏆</span> Рейтинг
-      </div>
-      <div class="nav-item">
-        <span class="icon">🔔</span> Сповіщення <span style="margin-left:auto;background:var(--danger);color:#fff;border-radius:10px;font-size:11px;padding:1px 7px;">3</span>
+        <span class="icon">🔔</span> Сповіщення
+        <span style="margin-left:auto;background:var(--danger);color:#fff;border-radius:10px;font-size:11px;padding:1px 7px;">3</span>
       </div>
     </nav>
-
     <div style="margin-top: auto; padding-top: 24px;">
       <div class="user-card">
         <div class="avatar">О</div>
@@ -393,22 +359,17 @@
     </div>
   </aside>
 
-  <!-- ═══════════════════════════════ MAIN FEED ═════════ -->
   <main class="main-feed" id="feedArea">
-
     <div class="feed-header">
       <div class="feed-title" id="feedTitle">Стрічка</div>
       <div class="feed-sub" id="feedSub">Що нового у вашому проджект-просторі</div>
     </div>
-
     <div class="tabs">
       <button class="tab active" onclick="filterFeed('all', this)">Всі</button>
       <button class="tab" onclick="filterFeed('goal', this)">🎯 Цілі</button>
       <button class="tab" onclick="filterFeed('declutter', this)">📦 Розхламлення</button>
       <button class="tab" onclick="filterFeed('request', this)">🙏 Запити</button>
     </div>
-
-    <!-- CREATE BOX -->
     <div class="create-box" id="createBox">
       <div class="create-row">
         <div class="avatar">О</div>
@@ -416,35 +377,25 @@
       </div>
       <div class="create-actions">
         <div class="create-types">
-          <button class="type-btn" data-type="goal"     onclick="selectType(this)">🎯 Ціль</button>
+          <button class="type-btn" data-type="goal" onclick="selectType(this)">🎯 Ціль</button>
           <button class="type-btn" data-type="declutter" onclick="selectType(this)">📦 Хлам</button>
-          <button class="type-btn" data-type="request"  onclick="selectType(this)">🙏 Запит</button>
+          <button class="type-btn" data-type="request" onclick="selectType(this)">🙏 Запит</button>
         </div>
         <button class="post-btn" onclick="quickPost()">Поширити</button>
       </div>
     </div>
-
-    <!-- POSTS CONTAINER -->
     <div id="postsContainer"></div>
-
   </main>
 
-  <!-- ═══════════════════════════════ RIGHT SIDEBAR ═════ -->
   <aside class="sidebar-right">
-
-    <!-- LEADERBOARD -->
     <div class="widget">
       <div class="widget-title">🏆 Топ розхламителів</div>
       <div id="leaderboard"></div>
     </div>
-
-    <!-- GIVEAWAY -->
     <div class="widget">
       <div class="widget-title">✨ Зараз роздають</div>
       <div class="giveaway-list" id="giveawayList"></div>
     </div>
-
-    <!-- TAGS -->
     <div class="widget">
       <div class="widget-title">🔥 Популярні теги</div>
       <div class="tags-cloud">
@@ -461,13 +412,9 @@
   </aside>
 </div>
 
-<!-- ═══════ CREATE POST MODAL ═════════════════════════════════════ -->
 <div class="modal-overlay" id="createModal" onclick="closeModalOutside(event,'createModal')">
   <div class="modal">
-    <div class="modal-title">
-      Новий пост
-      <button class="modal-close" onclick="closeModal('createModal')">×</button>
-    </div>
+    <div class="modal-title">Новий пост <button class="modal-close" onclick="closeModal('createModal')">×</button></div>
     <div class="form-group">
       <label class="form-label">Тип публікації</label>
       <select class="form-input" id="modalType" onchange="updateModalFields()">
@@ -480,7 +427,6 @@
       <label class="form-label">Текст</label>
       <textarea class="form-input" id="modalText" rows="3" placeholder="Опиши свій пост..."></textarea>
     </div>
-    <!-- GOAL FIELDS -->
     <div id="goalFields">
       <div class="form-group">
         <label class="form-label">Назва цілі</label>
@@ -492,7 +438,6 @@
         <span id="goalProgVal" style="font-size:13px;color:var(--gray-60);">0%</span>
       </div>
     </div>
-    <!-- DECLUTTER FIELDS -->
     <div id="declutterFields" style="display:none;">
       <div class="form-group">
         <label class="form-label">Що роздаєш?</label>
@@ -508,7 +453,6 @@
         </select>
       </div>
     </div>
-    <!-- REQUEST FIELDS -->
     <div id="requestFields" style="display:none;">
       <div class="form-group">
         <label class="form-label">Що шукаєш?</label>
@@ -530,13 +474,9 @@
   </div>
 </div>
 
-<!-- ═══════ REQUEST ITEM MODAL ════════════════════════════════════ -->
 <div class="modal-overlay" id="requestItemModal" onclick="closeModalOutside(event,'requestItemModal')">
   <div class="modal">
-    <div class="modal-title">
-      Хочу це! 🙋
-      <button class="modal-close" onclick="closeModal('requestItemModal')">×</button>
-    </div>
+    <div class="modal-title">Хочу це! 🙋 <button class="modal-close" onclick="closeModal('requestItemModal')">×</button></div>
     <p style="color:var(--gray-60);font-size:14px;margin-bottom:20px;">Власник побачить твій запит та зв'яжеться з тобою.</p>
     <div class="form-group">
       <label class="form-label">Чому саме тобі?</label>
@@ -550,11 +490,9 @@
   </div>
 </div>
 
-<!-- TOAST -->
 <div class="toast" id="toast"></div>
 
 <script>
-// ─── DATA ───────────────────────────────────────────────────────
 const AVATARS = {
   'Марина К.':  { initials: 'М', color: '#d4a373' },
   'Тарас В.':   { initials: 'Т', color: '#8ecae6' },
@@ -566,62 +504,12 @@ const AVATARS = {
 };
 
 let posts = [
-  {
-    id: 1, type: 'goal', author: 'Марина К.', time: '2 год тому',
-    text: 'Поставила собі ціль на цей місяць — пробігти перші 10 км без зупинки. Сьогодні 3-й день тренувань! 💪',
-    goalTitle: 'Пробігти 10 км', progress: 30,
-    likes: 14, liked: false, comments: [
-      { author: 'Оля Б.', text: 'Ти молодчинка! Я за тебе болію 🔥', time: '1 год тому' },
-      { author: 'Тарас В.', text: 'Тримай темп! 💨', time: '45 хв тому' }
-    ]
-  },
-  {
-    id: 2, type: 'declutter', author: 'Тарас В.', time: '4 год тому',
-    text: 'Прибираю косметичку — лишилось забагато всього з минулих проджект-панів 😅 Роздаю трьом щасливчикам!',
-    items: [
-      { emoji: '💄', label: 'Помада' },
-      { emoji: '🧴', label: 'Тонік' },
-      { emoji: '👁️', label: 'Туш' },
-    ],
-    likes: 27, liked: false, requests: 5,
-    comments: [
-      { author: 'Іра Т.', text: 'Хочу туш якщо ще доступна!', time: '3 год тому' }
-    ]
-  },
-  {
-    id: 3, type: 'request', author: 'Оля Б.', time: '6 год тому',
-    text: 'Шукаю крем з SPF або BB-крем в гарному стані — якщо у вас є зайвий, напишіть будь ласка!',
-    reqItem: '☀️ BB-крем або SPF-крем', reqCat: '💄 Косметика',
-    likes: 8, liked: false, comments: []
-  },
-  {
-    id: 4, type: 'goal', author: 'Денис М.', time: '1 день тому',
-    text: 'Фінальний звіт по великій цілі — читати 12 книг за рік. Дочитав 11-у! Ще одна — і перша велика ціль виконана 🎉',
-    goalTitle: 'Прочитати 12 книг за рік', progress: 92,
-    likes: 41, liked: false, comments: [
-      { author: 'Марина К.', text: 'Боже, ти крутий! Яка остання книга?', time: '23 год тому' },
-      { author: 'Саша Г.', text: 'Надихаєш 📚', time: '20 год тому' },
-    ]
-  },
-  {
-    id: 5, type: 'declutter', author: 'Іра Т.', time: '2 дні тому',
-    text: 'Звільняю місце перед новим сезоном. Все у відмінному стані, перевірено! Пишіть — домовимось.',
-    items: [
-      { emoji: '👗', label: 'Сукня' },
-      { emoji: '🧣', label: 'Шарф' },
-      { emoji: '👜', label: 'Сумка' },
-    ],
-    likes: 19, liked: false, requests: 8,
-    comments: []
-  },
-  {
-    id: 6, type: 'goal', author: 'Саша Г.', time: '3 дні тому',
-    text: 'Починаю 30-денний виклик без імпульсивних покупок. Сьогодні день 1. Вже хочу купити свічку 🕯️ але тримаюсь!',
-    goalTitle: '30 днів без імпульсних покупок', progress: 3,
-    likes: 33, liked: false, comments: [
-      { author: 'Денис М.', text: 'Я пробував і зламався на день 8 😂 Удачі!', time: '3 дні тому' }
-    ]
-  },
+  { id: 1, type: 'goal', author: 'Марина К.', time: '2 год тому', text: 'Поставила собі ціль на цей місяць — пробігти перші 10 км без зупинки. Сьогодні 3-й день тренувань! 💪', goalTitle: 'Пробігти 10 км', progress: 30, likes: 14, liked: false, comments: [{ author: 'Оля Б.', text: 'Ти молодчинка! Я за тебе болію 🔥', time: '1 год тому' }, { author: 'Тарас В.', text: 'Тримай темп! 💨', time: '45 хв тому' }] },
+  { id: 2, type: 'declutter', author: 'Тарас В.', time: '4 год тому', text: 'Прибираю косметичку — лишилось забагато всього з минулих проджект-панів 😅 Роздаю трьом щасливчикам!', items: [{ emoji: '💄', label: 'Помада' }, { emoji: '🧴', label: 'Тонік' }, { emoji: '👁️', label: 'Туш' }], likes: 27, liked: false, requests: 5, comments: [{ author: 'Іра Т.', text: 'Хочу туш якщо ще доступна!', time: '3 год тому' }] },
+  { id: 3, type: 'request', author: 'Оля Б.', time: '6 год тому', text: 'Шукаю крем з SPF або BB-крем в гарному стані — якщо у вас є зайвий, напишіть будь ласка!', reqItem: '☀️ BB-крем або SPF-крем', reqCat: '💄 Косметика', likes: 8, liked: false, comments: [] },
+  { id: 4, type: 'goal', author: 'Денис М.', time: '1 день тому', text: 'Фінальний звіт по великій цілі — читати 12 книг за рік. Дочитав 11-у! Ще одна — і перша велика ціль виконана 🎉', goalTitle: 'Прочитати 12 книг за рік', progress: 92, likes: 41, liked: false, comments: [{ author: 'Марина К.', text: 'Боже, ти крутий! Яка остання книга?', time: '23 год тому' }, { author: 'Саша Г.', text: 'Надихаєш 📚', time: '20 год тому' }] },
+  { id: 5, type: 'declutter', author: 'Іра Т.', time: '2 дні тому', text: 'Звільняю місце перед новим сезоном. Все у відмінному стані, перевірено! Пишіть — домовимось.', items: [{ emoji: '👗', label: 'Сукня' }, { emoji: '🧣', label: 'Шарф' }, { emoji: '👜', label: 'Сумка' }], likes: 19, liked: false, requests: 8, comments: [] },
+  { id: 6, type: 'goal', author: 'Саша Г.', time: '3 дні тому', text: 'Починаю 30-денний виклик без імпульсивних покупок. Сьогодні день 1. Вже хочу купити свічку 🕯️ але тримаюсь!', goalTitle: '30 днів без імпульсних покупок', progress: 3, likes: 33, liked: false, comments: [{ author: 'Денис М.', text: 'Я пробував і зламався на день 8 😂 Удачі!', time: '3 дні тому' }] },
 ];
 
 const leaders = [
@@ -633,136 +521,47 @@ const leaders = [
 ];
 
 const giveaways = [
-  { emoji: '💄', name: 'Помада MAC',        from: 'Тарас В.', reqs: 3 },
-  { emoji: '🧴', name: 'Сироватка Clinique', from: 'Оля Б.',  reqs: 7 },
-  { emoji: '👗', name: 'Плаття H&M р.S',    from: 'Іра Т.',   reqs: 5 },
+  { emoji: '💄', name: 'Помада MAC', from: 'Тарас В.', reqs: 3 },
+  { emoji: '🧴', name: 'Сироватка Clinique', from: 'Оля Б.', reqs: 7 },
+  { emoji: '👗', name: 'Плаття H&M р.S', from: 'Іра Т.', reqs: 5 },
   { emoji: '📚', name: 'Книга "Атомні звички"', from: 'Денис М.', reqs: 2 },
 ];
 
-// ─── STATE ──────────────────────────────────────────────────────
 let currentFilter = 'all';
-
-// ─── INIT ────────────────────────────────────────────────────────
 renderAll();
 
-function renderAll() {
-  renderPosts();
-  renderLeaderboard();
-  renderGiveaways();
-}
+function renderAll() { renderPosts(); renderLeaderboard(); renderGiveaways(); }
 
-// ─── AVATAR HELPER ────────────────────────────────────────────────
 function avatarHTML(author, size='') {
   const a = AVATARS[author] || { initials: author[0], color: '#999' };
   return `<div class="avatar ${size}" style="background:${a.color}">${a.initials}</div>`;
 }
 
-// ─── POSTS ────────────────────────────────────────────────────────
 function renderPosts() {
   const container = document.getElementById('postsContainer');
   const filtered = currentFilter === 'all' ? posts : posts.filter(p => p.type === currentFilter);
-
-  if (filtered.length === 0) {
-    container.innerHTML = `<div class="empty-state"><div class="empty-icon">🔍</div><div class="empty-text">Поки тут порожньо</div></div>`;
-    return;
-  }
+  if (filtered.length === 0) { container.innerHTML = `<div class="empty-state"><div class="empty-icon">🔍</div><div class="empty-text">Поки тут порожньо</div></div>`; return; }
   container.innerHTML = filtered.map(postHTML).join('');
 }
 
 function postHTML(p) {
   const badges = { goal: 'badge-goal', declutter: 'badge-declut', request: 'badge-request' };
   const labels = { goal: '🎯 Ціль', declutter: '📦 Хлам', request: '🙏 Запит' };
-
   let innerContent = '';
-
   if (p.type === 'goal') {
     const done = p.progress >= 100;
-    innerContent = `
-      <div class="goal-block">
-        <div class="goal-label">
-          <span>${p.goalTitle || 'Ціль'}</span>
-          <span>${p.progress}%</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill ${done?'done':''}" style="width:${p.progress}%"></div>
-        </div>
-      </div>`;
+    innerContent = `<div class="goal-block"><div class="goal-label"><span>${p.goalTitle || 'Ціль'}</span><span>${p.progress}%</span></div><div class="progress-bar"><div class="progress-fill ${done?'done':''}" style="width:${p.progress}%"></div></div></div>`;
   }
-
   if (p.type === 'declutter' && p.items) {
-    innerContent = `<div class="item-grid">
-      ${p.items.map(it => `
-        <div class="item-thumb">
-          <div class="item-thumb-placeholder">${it.emoji}</div>
-          <div class="item-tag">${it.label}</div>
-        </div>`).join('')}
-    </div>
-    <button class="type-btn" style="margin-bottom:10px;" onclick="openModal('requestItemModal')">
-      🙋 Хочу це! ${p.requests ? `<span style="color:var(--accent);margin-left:4px;">${p.requests} запитів</span>` : ''}
-    </button>`;
+    innerContent = `<div class="item-grid">${p.items.map(it => `<div class="item-thumb"><div class="item-thumb-placeholder">${it.emoji}</div><div class="item-tag">${it.label}</div></div>`).join('')}</div><button class="type-btn" style="margin-bottom:10px;" onclick="openModal('requestItemModal')">🙋 Хочу це! ${p.requests ? `<span style="color:var(--accent);margin-left:4px;">${p.requests} запитів</span>` : ''}</button>`;
   }
-
   if (p.type === 'request') {
-    innerContent = `
-      <div class="request-block">
-        <div class="request-icon">${p.reqCat?.split(' ')[0] || '🔍'}</div>
-        <div class="request-info">
-          <div class="req-title">${p.reqItem || 'Шукаю річ'}</div>
-          <div class="req-sub">${p.reqCat || ''}</div>
-        </div>
-      </div>`;
+    innerContent = `<div class="request-block"><div class="request-icon">${p.reqCat?.split(' ')[0] || '🔍'}</div><div class="request-info"><div class="req-title">${p.reqItem || 'Шукаю річ'}</div><div class="req-sub">${p.reqCat || ''}</div></div></div>`;
   }
-
-  const commentsHTML = p.comments.map(c => `
-    <div class="comment">
-      ${avatarHTML(c.author, 'sm')}
-      <div class="comment-body">
-        <span class="comment-author">${c.author}</span>
-        <div class="comment-text">${c.text}</div>
-        <div class="comment-time">${c.time}</div>
-      </div>
-    </div>`).join('');
-
-  return `
-    <div class="card" id="post-${p.id}">
-      <div class="card-body">
-        <div class="post-header">
-          ${avatarHTML(p.author)}
-          <div class="post-meta">
-            <div class="post-author">${p.author}</div>
-            <div class="post-time">${p.time}</div>
-          </div>
-          <span class="post-badge ${badges[p.type]}">${labels[p.type]}</span>
-        </div>
-        <div class="post-text">${p.text}</div>
-        ${innerContent}
-      </div>
-      <div class="post-actions">
-        <button class="action-btn ${p.liked?'liked':''}" onclick="toggleLike(${p.id})">
-          <span class="action-icon">${p.liked?'❤️':'🤍'}</span>
-          <span>${p.likes}</span>
-        </button>
-        <button class="action-btn" onclick="toggleComments(${p.id})">
-          <span class="action-icon">💬</span>
-          <span>${p.comments.length}</span>
-        </button>
-        <button class="action-btn" onclick="sharePost(${p.id})">
-          <span class="action-icon">↗️</span>
-          <span>Поділись</span>
-        </button>
-      </div>
-      <div class="comments-section" id="comments-${p.id}">
-        <div class="comment-input-row">
-          ${avatarHTML('Олена Гаврій', 'sm')}
-          <input type="text" class="comment-input" id="comment-input-${p.id}" placeholder="Написати коментар..." onkeydown="if(event.key==='Enter')addComment(${p.id})" />
-          <button class="comment-send" onclick="addComment(${p.id})">↑</button>
-        </div>
-        <div id="comments-list-${p.id}">${commentsHTML}</div>
-      </div>
-    </div>`;
+  const commentsHTML = p.comments.map(c => `<div class="comment">${avatarHTML(c.author, 'sm')}<div class="comment-body"><span class="comment-author">${c.author}</span><div class="comment-text">${c.text}</div><div class="comment-time">${c.time}</div></div></div>`).join('');
+  return `<div class="card" id="post-${p.id}"><div class="card-body"><div class="post-header">${avatarHTML(p.author)}<div class="post-meta"><div class="post-author">${p.author}</div><div class="post-time">${p.time}</div></div><span class="post-badge ${badges[p.type]}">${labels[p.type]}</span></div><div class="post-text">${p.text}</div>${innerContent}</div><div class="post-actions"><button class="action-btn ${p.liked?'liked':''}" onclick="toggleLike(${p.id})"><span class="action-icon">${p.liked?'❤️':'🤍'}</span><span>${p.likes}</span></button><button class="action-btn" onclick="toggleComments(${p.id})"><span class="action-icon">💬</span><span>${p.comments.length}</span></button><button class="action-btn" onclick="sharePost(${p.id})"><span class="action-icon">↗️</span><span>Поділись</span></button></div><div class="comments-section" id="comments-${p.id}"><div class="comment-input-row">${avatarHTML('Олена Гаврій', 'sm')}<input type="text" class="comment-input" id="comment-input-${p.id}" placeholder="Написати коментар..." onkeydown="if(event.key==='Enter')addComment(${p.id})" /><button class="comment-send" onclick="addComment(${p.id})">↑</button></div><div id="comments-list-${p.id}">${commentsHTML}</div></div></div>`;
 }
 
-// ─── ACTIONS ──────────────────────────────────────────────────────
 function toggleLike(id) {
   const p = posts.find(x => x.id === id);
   if (!p) return;
@@ -773,8 +572,7 @@ function toggleLike(id) {
 }
 
 function toggleComments(id) {
-  const el = document.getElementById(`comments-${id}`);
-  el.classList.toggle('open');
+  document.getElementById(`comments-${id}`).classList.toggle('open');
 }
 
 function addComment(id) {
@@ -784,29 +582,15 @@ function addComment(id) {
   const p = posts.find(x => x.id === id);
   p.comments.push({ author: 'Олена Гаврій', text, time: 'щойно' });
   input.value = '';
-  const list = document.getElementById(`comments-list-${id}`);
-  list.innerHTML += `
-    <div class="comment">
-      ${avatarHTML('Олена Гаврій', 'sm')}
-      <div class="comment-body">
-        <span class="comment-author">Олена Гаврій</span>
-        <div class="comment-text">${text}</div>
-        <div class="comment-time">щойно</div>
-      </div>
-    </div>`;
-  // update count button
+  document.getElementById(`comments-list-${id}`).innerHTML += `<div class="comment">${avatarHTML('Олена Гаврій', 'sm')}<div class="comment-body"><span class="comment-author">Олена Гаврій</span><div class="comment-text">${text}</div><div class="comment-time">щойно</div></div></div>`;
   const btn = document.querySelector(`#post-${id} .action-btn:nth-child(2) span:last-child`);
   if (btn) btn.textContent = p.comments.length;
   showToast('💬 Коментар додано!');
 }
 
-function sharePost(id) {
-  showToast('🔗 Посилання скопійовано!');
-}
+function sharePost(id) { showToast('🔗 Посилання скопійовано!'); }
 
-// ─── CREATE POST ──────────────────────────────────────────────────
 let selectedType = 'goal';
-
 function selectType(btn) {
   document.querySelectorAll('#createBox .type-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
@@ -823,31 +607,19 @@ function quickPost() {
 
 function updateModalFields() {
   const type = document.getElementById('modalType').value;
-  document.getElementById('goalFields').style.display     = type === 'goal'      ? '' : 'none';
+  document.getElementById('goalFields').style.display = type === 'goal' ? '' : 'none';
   document.getElementById('declutterFields').style.display = type === 'declutter' ? '' : 'none';
-  document.getElementById('requestFields').style.display  = type === 'request'   ? '' : 'none';
+  document.getElementById('requestFields').style.display = type === 'request' ? '' : 'none';
 }
 
 function submitPost() {
   const type = document.getElementById('modalType').value;
   const text = document.getElementById('modalText').value.trim();
   if (!text) { showToast('⚠️ Додай текст посту!'); return; }
-
   let extra = {};
-  if (type === 'goal') {
-    extra.goalTitle = document.getElementById('goalTitle').value || 'Нова ціль';
-    extra.progress  = parseInt(document.getElementById('goalProgress').value);
-  }
-  if (type === 'declutter') {
-    const item = document.getElementById('itemName').value;
-    extra.items = item ? [{ emoji: '📦', label: item }] : [];
-    extra.requests = 0;
-  }
-  if (type === 'request') {
-    extra.reqItem = document.getElementById('reqItem').value || 'Шукаю річ';
-    extra.reqCat  = document.getElementById('reqCat').value;
-  }
-
+  if (type === 'goal') { extra.goalTitle = document.getElementById('goalTitle').value || 'Нова ціль'; extra.progress = parseInt(document.getElementById('goalProgress').value); }
+  if (type === 'declutter') { const item = document.getElementById('itemName').value; extra.items = item ? [{ emoji: '📦', label: item }] : []; extra.requests = 0; }
+  if (type === 'request') { extra.reqItem = document.getElementById('reqItem').value || 'Шукаю річ'; extra.reqCat = document.getElementById('reqCat').value; }
   addPost(type, text, extra);
   closeModal('createModal');
   document.getElementById('modalText').value = '';
@@ -855,16 +627,10 @@ function submitPost() {
 }
 
 function addPost(type, text, extra) {
-  const newPost = {
-    id: Date.now(), type, author: 'Олена Гаврій',
-    time: 'щойно', text, likes: 0, liked: false, comments: [],
-    ...extra
-  };
-  posts.unshift(newPost);
+  posts.unshift({ id: Date.now(), type, author: 'Олена Гаврій', time: 'щойно', text, likes: 0, liked: false, comments: [], ...extra });
   renderPosts();
 }
 
-// ─── FILTER ───────────────────────────────────────────────────────
 function filterFeed(type, btn) {
   currentFilter = type;
   document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
@@ -879,12 +645,10 @@ function switchTab(tab) {
   document.getElementById('feedSub').textContent = sub;
   document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
   event.currentTarget.classList.add('active');
-  const typeMap = { all: 'all', goals: 'goal', declutter: 'declutter', requests: 'request' };
-  currentFilter = typeMap[tab] || 'all';
+  currentFilter = { all: 'all', goals: 'goal', declutter: 'declutter', requests: 'request' }[tab] || 'all';
   renderPosts();
 }
 
-// ─── REQUEST ITEM ─────────────────────────────────────────────────
 function sendRequest() {
   const msg = document.getElementById('reqMessage').value.trim();
   const contact = document.getElementById('reqContact').value.trim();
@@ -895,43 +659,18 @@ function sendRequest() {
   document.getElementById('reqContact').value = '';
 }
 
-// ─── WIDGETS ─────────────────────────────────────────────────────
 function renderLeaderboard() {
-  document.getElementById('leaderboard').innerHTML = leaders.map((l, i) => `
-    <div class="leader-item">
-      <span class="leader-rank">${i+1}</span>
-      ${avatarHTML(l.name, 'sm')}
-      <span class="leader-name">${l.name}</span>
-      ${l.crown ? `<span class="leader-crown">${l.crown}</span>` : ''}
-      <span class="leader-score">${l.score}</span>
-    </div>`).join('');
+  document.getElementById('leaderboard').innerHTML = leaders.map((l, i) => `<div class="leader-item"><span class="leader-rank">${i+1}</span>${avatarHTML(l.name, 'sm')}<span class="leader-name">${l.name}</span>${l.crown ? `<span class="leader-crown">${l.crown}</span>` : ''}<span class="leader-score">${l.score}</span></div>`).join('');
 }
 
 function renderGiveaways() {
-  document.getElementById('giveawayList').innerHTML = giveaways.map(g => `
-    <div class="giveaway-item" onclick="openModal('requestItemModal')">
-      <div class="giveaway-thumb">${g.emoji}</div>
-      <div class="giveaway-info">
-        <div class="g-name">${g.name}</div>
-        <div class="g-from">від ${g.from}</div>
-        <div class="g-requests">${g.reqs} охочих</div>
-      </div>
-    </div>`).join('');
+  document.getElementById('giveawayList').innerHTML = giveaways.map(g => `<div class="giveaway-item" onclick="openModal('requestItemModal')"><div class="giveaway-thumb">${g.emoji}</div><div class="giveaway-info"><div class="g-name">${g.name}</div><div class="g-from">від ${g.from}</div><div class="g-requests">${g.reqs} охочих</div></div></div>`).join('');
 }
 
-// ─── MODAL ────────────────────────────────────────────────────────
-function openModal(id) {
-  document.getElementById(id).classList.add('open');
-  if (id === 'createModal') updateModalFields();
-}
-function closeModal(id) {
-  document.getElementById(id).classList.remove('open');
-}
-function closeModalOutside(e, id) {
-  if (e.target === document.getElementById(id)) closeModal(id);
-}
+function openModal(id) { document.getElementById(id).classList.add('open'); if (id === 'createModal') updateModalFields(); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+function closeModalOutside(e, id) { if (e.target === document.getElementById(id)) closeModal(id); }
 
-// ─── TOAST ────────────────────────────────────────────────────────
 let toastTimer;
 function showToast(msg) {
   const t = document.getElementById('toast');
